@@ -3,7 +3,7 @@
 # Ahmed Fayez Ahmed
 ### Mechanical Design & CAE Simulation Engineer — CFD, FEA & Turbomachinery
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-fayez-a9289a18b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-fayez-cae)
 [![Credly](https://img.shields.io/badge/Siemens_Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/ahmed-fayez.03d1b53d)
 [![Email](https://img.shields.io/badge/Email-fayez.ahmed.official%40gmail.com-0F4C81?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fayez.ahmed.official@gmail.com)
 
